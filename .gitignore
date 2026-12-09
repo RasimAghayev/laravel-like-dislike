@@ -18,3 +18,12 @@ yarn-error.log
 # Project exclude paths
 /storage/app/
 /storage/framework/
+# Repo standards: secrets and IDE artifacts (CLAUDE.md)
+.env.*
+!.env.example
+*.pem
+id_rsa*
+id_ed25519*
+.idea/
+.vscode/
+
