@@ -6,12 +6,12 @@
     },
     "devDependencies": {
         "@popperjs/core": "^2.10.2",
-        "axios": "^1.20.0",
-        "bootstrap": "^5.2.1",
+        "axios": "^1.23.0",
+        "bootstrap": "^5.3.9",
         "laravel-vite-plugin": "^1.0.0",
         "lodash": "^4.18.1",
-        "postcss": "^8.5.32",
+        "postcss": "^8.5.35",
         "sass": "^1.32.11",
-        "vite": "^8.3.7"
+        "vite": "^8.4.5"
     }
 }
